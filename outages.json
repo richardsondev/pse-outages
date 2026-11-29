@@ -1,21 +1,142 @@
 {
   "UnplannedOutageSummary": {
-    "CustomerAfftectedCount": 0,
-    "OutageCount": 0,
-    "LastUpdatedDatetime": "11/29 03:29 AM"
+    "CustomerAfftectedCount": 8,
+    "OutageCount": 1,
+    "LastUpdatedDatetime": "11/29 03:49 AM"
   },
   "PlannedOutageSummary": {
     "CustomerAfftectedCount": 3,
     "OutageCount": 1,
-    "LastUpdatedDatetime": "11/29 03:29 AM"
+    "LastUpdatedDatetime": "11/29 03:49 AM"
   },
   "PSPSSummary": {
     "CustomerAfftectedCount": 0,
     "OutageCount": 0,
-    "LastUpdatedDatetime": "11/29 03:29 AM"
+    "LastUpdatedDatetime": "11/29 03:49 AM"
   },
   "CustomerProfile": null,
   "PseMap": [
+    {
+      "DataProvider": {
+        "Attributes": [
+          {
+            "Name": "Start time",
+            "RefName": "StartDate",
+            "Value": "11/29 03:34 AM",
+            "RefValue": "",
+            "NoDisplay": false
+          },
+          {
+            "Name": "Customers impacted",
+            "RefName": "Customers impacted",
+            "Value": "8",
+            "RefValue": "",
+            "NoDisplay": false
+          },
+          {
+            "Name": "Status",
+            "RefName": "Status",
+            "Value": "Outage reported",
+            "RefValue": "Outage reported",
+            "NoDisplay": false
+          },
+          {
+            "Name": "Cause",
+            "RefName": "Cause",
+            "Value": "Under investigation",
+            "RefValue": "",
+            "NoDisplay": false
+          },
+          {
+            "Name": "Last update",
+            "RefName": "LastUpdated",
+            "Value": "11/29 03:45 AM",
+            "RefValue": "",
+            "NoDisplay": false
+          },
+          {
+            "Name": "Est. restoration time",
+            "RefName": "Est. Restoration time",
+            "Value": "11/29 07:00 AM",
+            "RefValue": "",
+            "NoDisplay": false
+          },
+          {
+            "Name": "Outage ID",
+            "RefName": "OutageEventId",
+            "Value": "INC1135511806",
+            "RefValue": "",
+            "NoDisplay": false
+          }
+        ],
+        "PointOfInterest": {
+          "Latitude": "48.82988",
+          "Longitude": "-122.27934",
+          "MapType": "Outage",
+          "PinType": "Outage",
+          "OrderType": "Outage",
+          "Title": "Bellingham",
+          "Id": "INC1135511806",
+          "PlannedOutage": false,
+          "FilterType": "Outage",
+          "IsHve": false,
+          "IsEPS": false
+        },
+        "CRCAttributes": null
+      },
+      "Polygon": [
+        {
+          "Latitude": "48.82946",
+          "Longitude": "-122.27622"
+        },
+        {
+          "Latitude": "48.82946",
+          "Longitude": "-122.27915"
+        },
+        {
+          "Latitude": "48.82946",
+          "Longitude": "-122.28193"
+        },
+        {
+          "Latitude": "48.82951",
+          "Longitude": "-122.28200"
+        },
+        {
+          "Latitude": "48.83032",
+          "Longitude": "-122.28191"
+        },
+        {
+          "Latitude": "48.83036",
+          "Longitude": "-122.28184"
+        },
+        {
+          "Latitude": "48.83030",
+          "Longitude": "-122.27726"
+        },
+        {
+          "Latitude": "48.83029",
+          "Longitude": "-122.27721"
+        },
+        {
+          "Latitude": "48.82954",
+          "Longitude": "-122.27617"
+        },
+        {
+          "Latitude": "48.82946",
+          "Longitude": "-122.27622"
+        }
+      ],
+      "BoundingBox": {
+        "Min": {
+          "Latitude": "48.82946",
+          "Longitude": "-122.28200"
+        },
+        "Max": {
+          "Latitude": "48.83036",
+          "Longitude": "-122.27617"
+        }
+      }
+    },
     {
       "DataProvider": {
         "Attributes": [
@@ -50,7 +171,7 @@
           {
             "Name": "Last update",
             "RefName": "LastUpdated",
-            "Value": "11/29 03:25 AM",
+            "Value": "11/29 03:45 AM",
             "RefValue": "",
             "NoDisplay": false
           },
@@ -126,5 +247,5 @@
       }
     }
   ],
-  "LastUpdated": "2026-11-29T11:29:03.522741+00:00"
+  "LastUpdated": "2026-11-29T11:49:08.1335729+00:00"
 }
