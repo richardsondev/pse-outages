@@ -1,18 +1,18 @@
 {
   "UnplannedOutageSummary": {
     "CustomerAfftectedCount": 86,
-    "OutageCount": 5,
-    "LastUpdatedDatetime": "12/04 04:49 AM"
+    "OutageCount": 6,
+    "LastUpdatedDatetime": "12/04 05:14 AM"
   },
   "PlannedOutageSummary": {
     "CustomerAfftectedCount": 0,
     "OutageCount": 0,
-    "LastUpdatedDatetime": "12/04 04:49 AM"
+    "LastUpdatedDatetime": "12/04 05:14 AM"
   },
   "PSPSSummary": {
     "CustomerAfftectedCount": 0,
     "OutageCount": 0,
-    "LastUpdatedDatetime": "12/04 04:49 AM"
+    "LastUpdatedDatetime": "12/04 05:14 AM"
   },
   "CustomerProfile": null,
   "PseMap": [
@@ -50,7 +50,7 @@
           {
             "Name": "Last update",
             "RefName": "LastUpdated",
-            "Value": "12/04 04:45 AM",
+            "Value": "12/04 05:10 AM",
             "RefValue": "",
             "NoDisplay": false
           },
@@ -167,7 +167,7 @@
           {
             "Name": "Last update",
             "RefName": "LastUpdated",
-            "Value": "12/04 04:45 AM",
+            "Value": "12/04 05:10 AM",
             "RefValue": "",
             "NoDisplay": false
           },
@@ -366,8 +366,8 @@
           {
             "Name": "Status",
             "RefName": "Status",
-            "Value": "Outage reported",
-            "RefValue": "Outage reported",
+            "Value": "Assessing damage",
+            "RefValue": "Waiting for repairs",
             "NoDisplay": false
           },
           {
@@ -380,7 +380,7 @@
           {
             "Name": "Last update",
             "RefName": "LastUpdated",
-            "Value": "12/04 04:45 AM",
+            "Value": "12/04 05:10 AM",
             "RefValue": "",
             "NoDisplay": false
           },
@@ -500,7 +500,7 @@
           {
             "Name": "Customers impacted",
             "RefName": "Customers impacted",
-            "Value": "60",
+            "Value": "14",
             "RefValue": "",
             "NoDisplay": false
           },
@@ -521,7 +521,7 @@
           {
             "Name": "Last update",
             "RefName": "LastUpdated",
-            "Value": "12/04 04:45 AM",
+            "Value": "12/04 05:10 AM",
             "RefValue": "",
             "NoDisplay": false
           },
@@ -541,8 +541,8 @@
           }
         ],
         "PointOfInterest": {
-          "Latitude": "46.96299",
-          "Longitude": "-123.09694",
+          "Latitude": "46.94779",
+          "Longitude": "-123.06093",
           "MapType": "Outage",
           "PinType": "Outage",
           "OrderType": "Outage",
@@ -557,12 +557,145 @@
       },
       "Polygon": [
         {
-          "Latitude": "46.93829",
-          "Longitude": "-123.07445"
+          "Latitude": "46.93836",
+          "Longitude": "-123.07446"
         },
         {
-          "Latitude": "46.97306",
-          "Longitude": "-123.13826"
+          "Latitude": "46.95335",
+          "Longitude": "-123.05681"
+        },
+        {
+          "Latitude": "46.95337",
+          "Longitude": "-123.05676"
+        },
+        {
+          "Latitude": "46.95373",
+          "Longitude": "-123.05310"
+        },
+        {
+          "Latitude": "46.95368",
+          "Longitude": "-123.05303"
+        },
+        {
+          "Latitude": "46.94987",
+          "Longitude": "-123.05410"
+        },
+        {
+          "Latitude": "46.94985",
+          "Longitude": "-123.05412"
+        },
+        {
+          "Latitude": "46.93829",
+          "Longitude": "-123.07437"
+        },
+        {
+          "Latitude": "46.93836",
+          "Longitude": "-123.07446"
+        }
+      ],
+      "BoundingBox": {
+        "Min": {
+          "Latitude": "46.93829",
+          "Longitude": "-123.07446"
+        },
+        "Max": {
+          "Latitude": "46.95373",
+          "Longitude": "-123.05303"
+        }
+      }
+    },
+    {
+      "DataProvider": {
+        "Attributes": [
+          {
+            "Name": "Start time",
+            "RefName": "StartDate",
+            "Value": "12/04 03:30 AM",
+            "RefValue": "",
+            "NoDisplay": false
+          },
+          {
+            "Name": "Customers impacted",
+            "RefName": "Customers impacted",
+            "Value": "46",
+            "RefValue": "",
+            "NoDisplay": false
+          },
+          {
+            "Name": "Status",
+            "RefName": "Status",
+            "Value": "Outage reported",
+            "RefValue": "Outage reported",
+            "NoDisplay": false
+          },
+          {
+            "Name": "Cause",
+            "RefName": "Cause",
+            "Value": "Under investigation",
+            "RefValue": "",
+            "NoDisplay": false
+          },
+          {
+            "Name": "Last update",
+            "RefName": "LastUpdated",
+            "Value": "12/04 05:10 AM",
+            "RefValue": "",
+            "NoDisplay": false
+          },
+          {
+            "Name": "Est. restoration time",
+            "RefName": "Est. Restoration time",
+            "Value": "12/04 08:30 AM",
+            "RefValue": "",
+            "NoDisplay": false
+          },
+          {
+            "Name": "Outage ID",
+            "RefName": "OutageEventId",
+            "Value": "INC1135513554",
+            "RefValue": "",
+            "NoDisplay": false
+          }
+        ],
+        "PointOfInterest": {
+          "Latitude": "46.97144",
+          "Longitude": "-123.10875",
+          "MapType": "Outage",
+          "PinType": "Outage",
+          "OrderType": "Crew1 - Outage",
+          "Title": "Olympia",
+          "Id": "INC1135513554",
+          "PlannedOutage": false,
+          "FilterType": "Outage",
+          "IsHve": false,
+          "IsEPS": false
+        },
+        "CRCAttributes": null
+      },
+      "Polygon": [
+        {
+          "Latitude": "46.95462",
+          "Longitude": "-123.07634"
+        },
+        {
+          "Latitude": "46.95522",
+          "Longitude": "-123.07956"
+        },
+        {
+          "Latitude": "46.95522",
+          "Longitude": "-123.07956"
+        },
+        {
+          "Latitude": "46.95587",
+          "Longitude": "-123.08289"
+        },
+        {
+          "Latitude": "46.95587",
+          "Longitude": "-123.08290"
+        },
+        {
+          "Latitude": "46.97305",
+          "Longitude": "-123.13825"
         },
         {
           "Latitude": "46.97307",
@@ -597,42 +730,26 @@
           "Longitude": "-123.07711"
         },
         {
-          "Latitude": "46.96533",
-          "Longitude": "-123.07711"
+          "Latitude": "46.96529",
+          "Longitude": "-123.07708"
         },
         {
-          "Latitude": "46.95372",
-          "Longitude": "-123.05306"
+          "Latitude": "46.95466",
+          "Longitude": "-123.07626"
         },
         {
-          "Latitude": "46.95368",
-          "Longitude": "-123.05303"
-        },
-        {
-          "Latitude": "46.94987",
-          "Longitude": "-123.05410"
-        },
-        {
-          "Latitude": "46.94985",
-          "Longitude": "-123.05412"
-        },
-        {
-          "Latitude": "46.93829",
-          "Longitude": "-123.07437"
-        },
-        {
-          "Latitude": "46.93829",
-          "Longitude": "-123.07445"
+          "Latitude": "46.95462",
+          "Longitude": "-123.07634"
         }
       ],
       "BoundingBox": {
         "Min": {
-          "Latitude": "46.93829",
+          "Latitude": "46.95462",
           "Longitude": "-123.13913"
         },
         "Max": {
           "Latitude": "46.98954",
-          "Longitude": "-123.05303"
+          "Longitude": "-123.07626"
         }
       }
     },
@@ -670,7 +787,7 @@
           {
             "Name": "Last update",
             "RefName": "LastUpdated",
-            "Value": "12/04 04:45 AM",
+            "Value": "12/04 05:10 AM",
             "RefValue": "",
             "NoDisplay": false
           },
@@ -850,5 +967,5 @@
       }
     }
   ],
-  "LastUpdated": "2026-12-04T12:49:07.7072892+00:00"
+  "LastUpdated": "2026-12-04T13:14:07.2299942+00:00"
 }
