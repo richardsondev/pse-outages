@@ -1,18 +1,18 @@
 {
   "UnplannedOutageSummary": {
-    "CustomerAfftectedCount": 27,
-    "OutageCount": 4,
-    "LastUpdatedDatetime": "12/04 09:09 PM"
+    "CustomerAfftectedCount": 30,
+    "OutageCount": 5,
+    "LastUpdatedDatetime": "12/04 09:29 PM"
   },
   "PlannedOutageSummary": {
     "CustomerAfftectedCount": 5,
     "OutageCount": 2,
-    "LastUpdatedDatetime": "12/04 09:09 PM"
+    "LastUpdatedDatetime": "12/04 09:29 PM"
   },
   "PSPSSummary": {
     "CustomerAfftectedCount": 0,
     "OutageCount": 0,
-    "LastUpdatedDatetime": "12/04 09:09 PM"
+    "LastUpdatedDatetime": "12/04 09:29 PM"
   },
   "CustomerProfile": null,
   "PseMap": [
@@ -50,7 +50,7 @@
           {
             "Name": "Last update",
             "RefName": "LastUpdated",
-            "Value": "12/04 09:05 PM",
+            "Value": "12/04 09:25 PM",
             "RefValue": "",
             "NoDisplay": false
           },
@@ -179,6 +179,115 @@
           {
             "Name": "Start time",
             "RefName": "StartDate",
+            "Value": "12/04 09:18 PM",
+            "RefValue": "",
+            "NoDisplay": false
+          },
+          {
+            "Name": "Customers impacted",
+            "RefName": "Customers impacted",
+            "Value": "3",
+            "RefValue": "",
+            "NoDisplay": false
+          },
+          {
+            "Name": "Status",
+            "RefName": "Status",
+            "Value": "Outage reported",
+            "RefValue": "Outage reported",
+            "NoDisplay": false
+          },
+          {
+            "Name": "Cause",
+            "RefName": "Cause",
+            "Value": "Under investigation",
+            "RefValue": "",
+            "NoDisplay": false
+          },
+          {
+            "Name": "Last update",
+            "RefName": "LastUpdated",
+            "Value": "12/04 09:25 PM",
+            "RefValue": "",
+            "NoDisplay": false
+          },
+          {
+            "Name": "Est. restoration time",
+            "RefName": "Est. Restoration time",
+            "Value": "12/05 12:30 AM",
+            "RefValue": "",
+            "NoDisplay": false
+          },
+          {
+            "Name": "Outage ID",
+            "RefName": "OutageEventId",
+            "Value": "INC1140141782",
+            "RefValue": "",
+            "NoDisplay": false
+          }
+        ],
+        "PointOfInterest": {
+          "Latitude": "48.48668",
+          "Longitude": "-122.61034",
+          "MapType": "Outage",
+          "PinType": "Outage",
+          "OrderType": "Outage",
+          "Title": "Anacortes",
+          "Id": "INC1140141782",
+          "PlannedOutage": false,
+          "FilterType": "Outage",
+          "IsHve": false,
+          "IsEPS": false
+        },
+        "CRCAttributes": null
+      },
+      "Polygon": [
+        {
+          "Latitude": "48.48643",
+          "Longitude": "-122.61068"
+        },
+        {
+          "Latitude": "48.48669",
+          "Longitude": "-122.61069"
+        },
+        {
+          "Latitude": "48.48674",
+          "Longitude": "-122.61065"
+        },
+        {
+          "Latitude": "48.48697",
+          "Longitude": "-122.60984"
+        },
+        {
+          "Latitude": "48.48690",
+          "Longitude": "-122.60976"
+        },
+        {
+          "Latitude": "48.48639",
+          "Longitude": "-122.61056"
+        },
+        {
+          "Latitude": "48.48643",
+          "Longitude": "-122.61068"
+        }
+      ],
+      "BoundingBox": {
+        "Min": {
+          "Latitude": "48.48639",
+          "Longitude": "-122.61069"
+        },
+        "Max": {
+          "Latitude": "48.48697",
+          "Longitude": "-122.60976"
+        }
+      }
+    },
+    {
+      "DataProvider": {
+        "Attributes": [
+          {
+            "Name": "Start time",
+            "RefName": "StartDate",
             "Value": "12/04 05:45 PM",
             "RefValue": "",
             "NoDisplay": false
@@ -207,7 +316,7 @@
           {
             "Name": "Last update",
             "RefName": "LastUpdated",
-            "Value": "12/04 09:05 PM",
+            "Value": "12/04 09:25 PM",
             "RefValue": "",
             "NoDisplay": false
           },
@@ -420,7 +529,7 @@
           {
             "Name": "Last update",
             "RefName": "LastUpdated",
-            "Value": "12/04 09:05 PM",
+            "Value": "12/04 09:25 PM",
             "RefValue": "",
             "NoDisplay": false
           },
@@ -633,7 +742,7 @@
           {
             "Name": "Last update",
             "RefName": "LastUpdated",
-            "Value": "12/04 09:05 PM",
+            "Value": "12/04 09:25 PM",
             "RefValue": "",
             "NoDisplay": false
           },
@@ -750,7 +859,7 @@
           {
             "Name": "Last update",
             "RefName": "LastUpdated",
-            "Value": "12/04 09:05 PM",
+            "Value": "12/04 09:25 PM",
             "RefValue": "",
             "NoDisplay": false
           },
@@ -853,8 +962,8 @@
           {
             "Name": "Status",
             "RefName": "Status",
-            "Value": "Assessing damage",
-            "RefValue": "Waiting for repairs",
+            "Value": "Crew onsite",
+            "RefValue": "Repair crew onsite",
             "NoDisplay": false
           },
           {
@@ -867,7 +976,7 @@
           {
             "Name": "Last update",
             "RefName": "LastUpdated",
-            "Value": "12/04 09:05 PM",
+            "Value": "12/04 09:25 PM",
             "RefValue": "",
             "NoDisplay": false
           },
@@ -1055,5 +1164,5 @@
       }
     }
   ],
-  "LastUpdated": "2026-12-05T05:09:07.4836044+00:00"
+  "LastUpdated": "2026-12-05T05:29:10.6456443+00:00"
 }
