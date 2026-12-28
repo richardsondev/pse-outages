@@ -2,6 +2,7 @@ name: Scrape latest data
 
 on:
   push:
+    branches: [main]
   workflow_dispatch:
   schedule:
     - cron:  '9,29,49 * * * *'
@@ -14,6 +15,8 @@ env:
 
 jobs:
   scheduled:
+    # Forks copy this workflow; only the upstream repository scrapes.
+    if: github.repository == 'richardsondev/pse-outages'
     runs-on: ubuntu-latest
     steps:
     - name: Check out repo
