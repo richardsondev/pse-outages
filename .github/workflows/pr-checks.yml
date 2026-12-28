@@ -1,0 +1,100 @@
+name: PR checks
+
+# Runs on pull requests, including ones from forks. pull_request (not
+# pull_request_target) gives fork PRs a read-only token and no secrets.
+# These checks are not required in branch protection: required checks also
+# apply to direct pushes, and the scraper pushes straight to main.
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: pr-checks-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+env:
+  ACTIONLINT_VERSION: 1.7.12
+  ACTIONLINT_SHA256: 8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8
+
+jobs:
+  data-untouched:
+    name: outages.json is unchanged
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+    - name: Fail if the pull request changes outages.json
+      env:
+        GH_TOKEN: ${{ github.token }}
+        REPO: ${{ github.repository }}
+        PR: ${{ github.event.pull_request.number }}
+      run: |-
+        files=$(gh api --paginate "repos/$REPO/pulls/$PR/files" \
+          --jq '.[] | .filename, (.previous_filename // empty)')
+        if grep -qx 'outages.json' <<<"$files"; then
+          echo "::error file=outages.json::Only the scraper updates outages.json. Restore the upstream copy (see CONTRIBUTING.md)."
+          exit 1
+        fi
+        echo "outages.json is not part of this pull request."
+
+  workflows:
+    name: Workflows pass actionlint
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+    - name: Check out the pull request
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        persist-credentials: false
+    - name: Install actionlint (pinned, checksum verified)
+      run: |-
+        tarball="actionlint_${ACTIONLINT_VERSION}_linux_amd64.tar.gz"
+        curl -fsSL --retry 3 -o "$RUNNER_TEMP/$tarball" \
+          "https://github.com/rhysd/actionlint/releases/download/v${ACTIONLINT_VERSION}/$tarball"
+        echo "${ACTIONLINT_SHA256}  $RUNNER_TEMP/$tarball" | sha256sum -c -
+        tar -xzf "$RUNNER_TEMP/$tarball" -C "$RUNNER_TEMP" actionlint
+    - name: Run actionlint
+      run: |-
+        "$RUNNER_TEMP/actionlint" -color
+
+  syntax:
+    name: JSON and YAML parse
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+    - name: Check out the pull request
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        persist-credentials: false
+    - name: Parse every tracked JSON and YAML file
+      # outages.json is left out: the scraper owns it and data-untouched
+      # already fails any pull request that changes it.
+      run: |-
+        python3 - <<'EOF'
+        import json, subprocess, sys
+        import yaml
+
+        files = subprocess.run(
+            ["git", "ls-files", "-z", "--", "*.json", "*.yml", "*.yaml"],
+            check=True, capture_output=True, text=True,
+        ).stdout.split("\0")
+        failed = 0
+        for path in filter(None, files):
+            if path == "outages.json":
+                continue
+            try:
+                with open(path, encoding="utf-8") as f:
+                    if path.endswith(".json"):
+                        json.load(f)
+                    else:
+                        list(yaml.safe_load_all(f))
+            except Exception as e:
+                failed += 1
+                print(f"::error file={path}::{type(e).__name__}: {e}".replace("\n", " "))
+            else:
+                print(f"ok  {path}")
+        sys.exit(1 if failed else 0)
+        EOF
